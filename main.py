@@ -68,7 +68,7 @@ INDEX_HTML = """<!doctype html>
 <body>
   <h1>Random Quotes</h1>
   <div class="card">
-    <blockquote id="text">Loading...!!</blockquote>
+    <blockquote id="text">Loading</blockquote>
     <div class="author" id="author"></div>
     <div class="tags" id="tags"></div>
   </div>
